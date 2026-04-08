@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-navy: #0B1F3A;
+  --color-navy-hover: #153055;
+  --color-cyan: #00D4FF;
+  --color-cyan-hover: #00bce3;
+  --color-mint: #6EE7B7;
+  --color-electric-green: #00FF94;
+  --color-amber: #FBBF24;
+
+  /* Neutrals */
+  --color-white: #FFFFFF;
+  --color-light-gray: #F4F6F8;
+  --color-dark-gray: #1F2933;
+
+  /* Semantic Mappings */
+  --color-background: var(--color-light-gray);
+  --color-foreground: var(--color-navy);
+
+  --color-primary: var(--color-navy);
+  --color-primary-foreground: var(--color-white);
+
+  --color-secondary: var(--color-cyan);
+  --color-secondary-foreground: var(--color-navy);
+
+  --font-sans: var(--font-inter);
+}
+
+@utility glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@utility glass-dark {
+  background: rgba(11, 31, 58, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+@utility glass-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-light-gray);
+  color: var(--color-navy);
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+}
